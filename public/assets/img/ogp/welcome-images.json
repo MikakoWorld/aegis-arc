@@ -1,0 +1,31 @@
+{
+  "source": "/",
+  "images": [
+    {
+      "variant": "pc",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "capture": "welcome-pc.png",
+      "captureWidth": 2880,
+      "captureHeight": 1538,
+      "ogp": "welcome-pc-ogp.png",
+      "ogpWidth": 1200,
+      "ogpHeight": 630
+    },
+    {
+      "variant": "sp",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "welcome-sp.png",
+      "captureWidth": 780,
+      "captureHeight": 1451,
+      "ogp": "welcome-sp-ogp.png",
+      "ogpWidth": 1200,
+      "ogpHeight": 630
+    }
+  ]
+}

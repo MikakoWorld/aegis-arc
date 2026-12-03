@@ -1,0 +1,22 @@
+---
+import SocialMeta from "../components/SocialMeta.astro";
+const fonts = [
+ {name:'普通に下手な左利きの字', author:'棚 / 棚屋', description:'左利きの筆跡をもとにしたラフな手書きフォント。', source:'https://booth.pm/ja/items/7159664', distribution:'https://booth.pm/ja/items/7159664', license:'/assets/fonts/signatures/hidarikiki-license.txt', licenseName:'作者独自の利用規約', licenseLink:'利用条件・配布元'},
+ {name:'よもぎ / Yomogi', author:'The Yomogi Project Authors / satsuyako', description:'やわらかい手書きの日本語フォント。', source:'https://github.com/satsuyako/YomogiFont', distribution:'https://github.com/google/fonts/tree/main/ofl/yomogi', license:'/assets/fonts/signatures/yomogi-OFL.txt'},
+ {name:'Klee One', author:'The Klee Project Authors / Fontworks', description:'丁寧で自然な手書きの日本語フォント。', source:'https://github.com/fontworks-fonts/Klee', distribution:'https://github.com/google/fonts/tree/main/ofl/kleeone', license:'/assets/fonts/signatures/kleeone-OFL.txt'},
+ {name:'Caveat', author:'The Caveat Project Authors', description:'英字の署名に使用する手書きフォント。', source:'https://github.com/googlefonts/caveat', distribution:'https://github.com/google/fonts/tree/main/ofl/caveat', license:'/assets/fonts/signatures/caveat-OFL.txt'},
+ {name:'Patrick Hand', author:'Copyright (c) 2010-2012 Patrick Wagesreiter (mail@patrickwagesreiter.at)', description:'丸みのある手書き英字フォント。', source:'https://github.com/google/fonts/tree/main/ofl/patrickhand', distribution:'https://github.com/google/fonts/tree/main/ofl/patrickhand', license:'/assets/fonts/signatures/patrickhand-OFL.txt'},
+ {name:'Nothing You Could Do', author:'Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)', description:'自然なくずし字の手書き英字フォント。', source:'https://github.com/google/fonts/tree/main/ofl/nothingyoucoulddo', distribution:'https://github.com/google/fonts/tree/main/ofl/nothingyoucoulddo', license:'/assets/fonts/signatures/nothingyoucoulddo-OFL.txt'},
+];
+---
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>クレジット｜アイギス・アーク</title><SocialMeta title="クレジット｜アイギス・アーク" description="アイギス・アーク公式サイトで使用しているフリーフォントの作者、配布元、ライセンスをご紹介します。" /><meta name="theme-color" content="#071321" /><link rel="icon" href="/assets/img/favicon-32.png" /></head>
+<body><header><a href="/">✦ AEGIS ARC</a><a href="/">公式サイトへ戻る ↗</a></header><main><span class="eyebrow">ACKNOWLEDGEMENTS</span><h1>クレジット</h1><p class="lead">サイトの制作に使用したフォントと、その制作者をご紹介します。</p>
+<h2>フリーフォント</h2><p>執行官カードジェネレータの署名に、以下のフォントを使用しています。各フォントの作者と配布者に感謝いたします。</p>
+<div class="fonts">{fonts.map(font=><article><span class="tag">SIGNATURE FONT</span><h3>{font.name}</h3><p>{font.description}</p><dl><dt>作者・権利表記</dt><dd>{font.author}</dd><dt>ライセンス</dt><dd>{font.licenseName ?? "SIL Open Font License 1.1"}</dd></dl><nav aria-label={`${font.name} の関連リンク`}><a href={font.source} target="_blank" rel="noopener noreferrer">制作元 ↗</a><a href={font.distribution} target="_blank" rel="noopener noreferrer">配布元 ↗</a><a href={font.license}>{font.licenseLink ?? "ライセンス全文"}</a></nav></article>)}</div>
+<p class="note">フォントファイルはサイト内に配置し、OFLフォントにはライセンス全文を、独自規約のフォントには利用条件と公式配布元への案内を同梱しています。フォントの権利はそれぞれの制作者に帰属します。</p>
+<a class="back" href="/executor-card/">執行官カードジェネレータへ →</a>
+</main><footer>AEGIS ARC OFFICIAL SITE</footer></body></html>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#071321;color:#f4f8ff;font-family:system-ui,sans-serif;line-height:1.9}a{color:#74d7ff;text-underline-offset:5px}header{max-width:1100px;margin:auto;padding:24px;display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #ffffff24;font-size:12px}header a{text-decoration:none}main{max-width:1000px;margin:auto;padding:60px 24px}.eyebrow,.tag{color:#74d7ff;letter-spacing:.2em;font-size:11px}h1{font-size:36px;margin:12px 0}h2{font-size:22px;margin-top:50px}h3{font-size:23px;margin:8px 0}.lead,p,dd{color:#a7b9cc}.fonts{display:grid;gap:18px;margin:28px 0}article{background:#0c1d2e;border:1px solid #ffffff24;border-radius:8px;padding:28px}dl{display:grid;grid-template-columns:140px 1fr;font-size:13px;gap:8px}dd{margin:0}nav{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;margin-top:22px}.note{font-size:12px}.back{display:inline-block;margin-top:30px}footer{max-width:1000px;margin:auto;padding:24px;border-top:1px solid #ffffff24;color:#a7b9cc;font-size:11px;letter-spacing:.15em}:focus-visible{outline:2px solid #d8af62;outline-offset:4px}@media(max-width:600px){main{padding:36px 18px}article{padding:20px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}h1{font-size:30px}}
+</style>

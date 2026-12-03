@@ -1,6 +1,11 @@
 # 画像は public/assets/img/gallery/ 配下に置いてください。
 # tags は複数指定できます。フィルターはこのタグから自動生成されます。
 items:
+  - id: AA-G-0192
+    src: /assets/img/gallery/ren/ren-welcome-20260720.jpg
+    tags: [熾月 廉]
+    position: 50% 19%
+
   - id: AA-G-0193
     src: /assets/img/gallery/ritsu/HYYqoS-bcAAqAUz.jpg
     tags: [千景 律]
