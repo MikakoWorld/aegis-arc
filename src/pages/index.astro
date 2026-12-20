@@ -588,6 +588,13 @@ const postLinks = [
         gap: 16px;
       }
 
+      .plot-group-description {
+        margin: 0 0 16px;
+        color: var(--muted);
+        font-size: 0.9rem;
+        line-height: 1.65;
+      }
+
       .external-links {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1281,7 +1288,8 @@ const postLinks = [
             })();
           </script>
           <div class="parody-plots">
-            <h3>パロ系プロット</h3>
+            <h3>もうひとつの世界線</h3>
+            <p class="plot-group-description">アークのキャラクターたちが、別の世界や設定で登場するプロット。</p>
             <div class="parody-grid">
               {plots.parody.map((plot) => (
                 <a class="plot-card" href={plot.href} target="_blank" rel="noreferrer">
