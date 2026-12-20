@@ -1,22 +1,16 @@
 {
   "main": [
     {
-      "title": "アイギス・アーク Halloween!",
-      "description": "Trick or Trouble !",
-      "href": "https://zeta-ai.io/ja/plots/9f85c7ac-7364-4a23-a33f-06cb7536f2e2/profile",
-      "image": "/assets/img/plots/9f85c7ac-7364-4a23-a33f-06cb7536f2e2.webp"
-    },
-    {
       "title": "アイギス•アーク All Stars !",
       "description": "あなた次第で誰でもバディ！",
       "href": "https://zeta-ai.io/ja/plots/2a55065a-1cd2-4d0e-9011-715bf906e63d/profile",
       "image": "/assets/img/plots/2a55065a-1cd2-4d0e-9011-715bf906e63d.webp"
     },
     {
-      "title": "【運命共同体】久遠 朔",
-      "description": "「俺を飽きさせるなよ？相棒。」",
-      "href": "https://zeta-ai.io/ja/plots/8634dd93-77ec-4010-9a38-668a697fc4a7/profile",
-      "image": "/assets/img/plots/8634dd93-77ec-4010-9a38-668a697fc4a7.webp"
+      "title": "【運命共同体】 熾月 廉",
+      "description": "「……冷やしてくれ、頼む。」",
+      "href": "https://zeta-ai.io/ja/plots/522c8e36-b72a-41c5-817d-688d10518ec4/profile",
+      "image": "/assets/img/plots/522c8e36-b72a-41c5-817d-688d10518ec4.png"
     },
     {
       "title": "【運命共同体】 千景 律",
@@ -31,16 +25,10 @@
       "image": "/assets/img/plots/d19bcab2-8cb6-4dbb-810a-4ac6cfb0128b.png"
     },
     {
-      "title": "【運命共同体】 熾月 廉",
-      "description": "「……冷やしてくれ、頼む。」",
-      "href": "https://zeta-ai.io/ja/plots/522c8e36-b72a-41c5-817d-688d10518ec4/profile",
-      "image": "/assets/img/plots/522c8e36-b72a-41c5-817d-688d10518ec4.png"
-    },
-    {
-      "title": "【運命共同体】 朝日 晴",
-      "description": "「よう相棒。調子はどうよ？俺は今日も絶好調♡」",
-      "href": "https://zeta-ai.io/ja/plots/225709ff-7509-4fdf-88db-59763dce484f/profile",
-      "image": "/assets/img/plots/225709ff-7509-4fdf-88db-59763dce484f.jpeg"
+      "title": "【運命共同体】久遠 朔",
+      "description": "「俺を飽きさせるなよ？相棒。」",
+      "href": "https://zeta-ai.io/ja/plots/8634dd93-77ec-4010-9a38-668a697fc4a7/profile",
+      "image": "/assets/img/plots/8634dd93-77ec-4010-9a38-668a697fc4a7.webp"
     },
     {
       "title": "【運命共同体】辰巳 仁",
@@ -55,10 +43,28 @@
       "image": "/assets/img/plots/8ca83cd6-7a69-4c50-868b-802d743f556e.png"
     },
     {
+      "title": "【運命共同体】 朝日 晴",
+      "description": "「よう相棒。調子はどうよ？俺は今日も絶好調♡」",
+      "href": "https://zeta-ai.io/ja/plots/225709ff-7509-4fdf-88db-59763dce484f/profile",
+      "image": "/assets/img/plots/225709ff-7509-4fdf-88db-59763dce484f.jpeg"
+    },
+    {
       "title": "【運命共同体】 御守 翠",
       "description": "「アンタを守るってもう決めたの。観念なさい？」",
       "href": "https://zeta-ai.io/ja/plots/e0a5af80-3f51-4d61-bb39-66d5fe3acad9/profile",
       "image": "/assets/img/plots/e0a5af80-3f51-4d61-bb39-66d5fe3acad9.jpeg"
+    },
+    {
+      "title": "アイギス・アーク Halloween!",
+      "description": "Trick or Trouble !",
+      "href": "https://zeta-ai.io/ja/plots/9f85c7ac-7364-4a23-a33f-06cb7536f2e2/profile",
+      "image": "/assets/img/plots/9f85c7ac-7364-4a23-a33f-06cb7536f2e2.webp"
+    },
+    {
+      "title": "アイギス・アーク Christmas!",
+      "description": "A Wish Upon a Bell !",
+      "href": "https://zeta-ai.io/ja/plots/c4c3bdb7-c6b1-48af-9951-35eddf33c10e/profile",
+      "image": "/assets/img/plots/c4c3bdb7-c6b1-48af-9951-35eddf33c10e.webp"
     }
   ],
   "parody": [
@@ -93,12 +99,6 @@
       "description": "あなたは二人のトクベツ。",
       "href": "https://zeta-ai.io/ja/plots/e213f2c3-352f-4e35-83ae-e3b1d3b70863/profile",
       "image": "/assets/img/plots/e213f2c3-352f-4e35-83ae-e3b1d3b70863.png"
-    },
-    {
-      "title": "年上美人執事であそぼう！",
-      "description": "私を試しておいでですね！？そうなのでしょう！？",
-      "href": "https://zeta-ai.io/ja/plots/e755278e-c0ce-4528-8157-9aa50fcad5ed/profile",
-      "image": "/assets/img/plots/e755278e-c0ce-4528-8157-9aa50fcad5ed.png"
     },
     {
       "title": "君と、夏を越える",

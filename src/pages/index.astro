@@ -1,6 +1,8 @@
 ---
 import SocialMeta from "../components/SocialMeta.astro";
+import ChristmasPlotFeature from "../components/ChristmasPlotFeature.astro";
 import plots from "../data/plots.json";
+const christmasPlot = plots.main.find((plot) => plot.href.includes("/c4c3bdb7-c6b1-48af-9951-35eddf33c10e/"));
 const pageTitle = "アイギス・アーク公式サイト｜AEGIS ARC ― 運命共同体";
 const pageDescription = "特殊対ノイズ機関『アイギス・アーク』の世界観、登場人物、関連ストーリー、ギャラリーを紹介する公式サイトです。";
 const structuredData = {
@@ -535,6 +537,10 @@ const postLinks = [
         border-color: rgb(116 215 255 / 0.64);
         background: rgb(18 37 61 / 0.96);
         transform: translateY(-2px);
+      }
+
+      .plot-card[hidden] {
+        display: none;
       }
 
       .plot-card img {
@@ -1236,14 +1242,44 @@ const postLinks = [
               <h2>運命共同体プロット</h2>
             </div>
           </header>
-          <div class="plot-grid">
-              {plots.main.map((plot) => (
-                <a class="plot-card" href={plot.href} target="_blank" rel="noreferrer">
-                  <img src={plot.image} alt={plot.title} loading="lazy" decoding="async" />
-                  <span class="plot-card-body"><strong>{plot.title}</strong><span>{plot.description}</span></span>
-                </a>
-              ))}
-            </div>
+          <div class="plot-grid" id="main-plot-grid">
+            {christmasPlot && <ChristmasPlotFeature plot={christmasPlot} />}
+            {plots.main.map((plot) => (
+              <a
+                class="plot-card"
+                data-christmas-card={plot === christmasPlot ? "" : undefined}
+                href={plot.href}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <img src={plot.image} alt={plot.title} loading="lazy" decoding="async" />
+                <span class="plot-card-body"><strong>{plot.title}</strong><span>{plot.description}</span></span>
+              </a>
+            ))}
+          </div>
+          <script is:inline>
+            (() => {
+              const grid = document.getElementById("main-plot-grid");
+              const feature = grid.querySelector("[data-christmas-feature]");
+              const card = grid.querySelector("[data-christmas-card]");
+              if (!feature || !card) return;
+              const start = Date.parse("2026-12-20T00:00:00+09:00");
+              const end = Date.parse("2026-12-28T00:00:00+09:00");
+              let timer;
+
+              function updateChristmasFeature() {
+                const now = Date.now();
+                const active = now >= start && now < end;
+                feature.hidden = !active;
+                card.hidden = active;
+                clearTimeout(timer);
+                if (active) timer = setTimeout(updateChristmasFeature, end - now);
+              }
+
+              updateChristmasFeature();
+              window.addEventListener("pageshow", updateChristmasFeature);
+            })();
+          </script>
           <div class="parody-plots">
             <h3>パロ系プロット</h3>
             <div class="parody-grid">
