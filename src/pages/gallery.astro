@@ -185,7 +185,7 @@ const tags = [...new Set(galleryItems.flatMap((item) => item.tags))].sort((a, b)
           return;
         }
         const correction = reportExclude.checked ? "掲載対象外" : selected.join("、");
-        const text = `@Mimmy_zeta001\nアイギス・アーク ギャラリーの誤判定報告\n画像ID「${item.id}」\n現在「${item.tags.join("、")}」→修正「${correction}」`;
+        const text = `@Mimmy_zeta001\nアイギス・アーク ギャラリーの誤判定報告\n画像ID「${item.id}」\n現在「${item.tags.join("、")}」→修正「${correction}」\n#アークサイト修正依頼`;
         reportPreview.textContent = text;
         reportSubmit.href = `https://x.com/intent/tweet?${new URLSearchParams({ text })}`;
       }
